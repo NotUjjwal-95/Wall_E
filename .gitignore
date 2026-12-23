@@ -1,0 +1,12 @@
+Secrets.h
+.gradle/
+.idea/
+build/
+local.properties
+*.jks
+*.keystore
+*.apk
+*.bin
+.env
+.DS_Store
+ 
